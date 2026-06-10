@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="@color/bg_dark">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="LG Service Remote"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Service Menu Control"
+        android:textSize="14sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="48dp" />
+
+    <!-- IN-START button -->
+    <Button
+        android:id="@+id/btnInStart"
+        android:layout_width="280dp"
+        android:layout_height="72dp"
+        android:text="IN-START"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/btn_green"
+        android:textColor="@color/btn_text"
+        android:layout_marginBottom="20dp"
+        style="@style/Widget.Material3.Button" />
+
+    <!-- EZ-ADJUST button -->
+    <Button
+        android:id="@+id/btnEzAdjust"
+        android:layout_width="280dp"
+        android:layout_height="72dp"
+        android:text="EZ-ADJUST"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/btn_blue"
+        android:textColor="@color/btn_text"
+        android:layout_marginBottom="20dp"
+        style="@style/Widget.Material3.Button" />
+
+    <!-- IN-STOP button -->
+    <Button
+        android:id="@+id/btnInStop"
+        android:layout_width="280dp"
+        android:layout_height="72dp"
+        android:text="IN-STOP"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/btn_red"
+        android:textColor="@color/btn_text"
+        android:layout_marginBottom="48dp"
+        style="@style/Widget.Material3.Button" />
+
+    <!-- Status text -->
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Initialising..."
+        android:textSize="13sp"
+        android:textColor="@color/text_secondary"
+        android:gravity="center" />
+
+</LinearLayout>
